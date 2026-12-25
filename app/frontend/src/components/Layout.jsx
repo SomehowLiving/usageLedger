@@ -4,6 +4,7 @@ import {
   BarChart3, Zap, List, Gauge, Receipt, ArrowLeftRight,
   TriangleAlert, Users, Key,
 } from "lucide-react";
+import { IS_DEMO } from "@/lib/api";
 
 const NAV = [
   { to: "/", label: "Overview", icon: BarChart3, end: true, testid: "nav-overview" },
@@ -56,6 +57,7 @@ export default function Layout() {
         <div className="px-5 py-4 border-t border-border">
           <div className="overline mb-1">Demo Workspace</div>
           <div className="font-mono text-xs text-neutral-700 break-all">AI API Co</div>
+          {IS_DEMO && <div className="text-[11px] text-neutral-500 mt-2">Demo data, kept in your browser.</div>}
         </div>
       </aside>
 
